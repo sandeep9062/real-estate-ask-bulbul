@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Free Seeker",
+    "price": 0,
+    "price_text": "Free",
+    "period": "forever",
+    "tag": "Students & Job Seekers",
+    "description": "Perfect for students, freshers, and employees relocating to Tricity.",
+    "features": [
+      "Unlimited property search",
+      "AI-powered smart search",
+      "Save up to 5 properties",
+      "View agent contact details",
+      "Download property brochures",
+      "Post 1 requirement"
+    ]
+  },
+  {
+    "name": "Pro Seeker",
+    "price": 299,
+    "price_text": "₹299 / month",
+    "period": "month",
+    "tag": "Serious Buyers & Tenants",
+    "description": "For serious buyers and tenants who want the best properties first.",
+    "features": [
+      "Everything in Free",
+      "Unlimited saved properties",
+      "Instant WhatsApp alerts",
+      "Priority listing visibility",
+      "Post unlimited requirements",
+      "AI property comparison tool",
+      "Early access to new listings",
+      "Direct landlord contact — no agent middleman",
+      "Zero brokerage properties only",
+      "WhatsApp directly to property owner",
+      "Priority support"
+    ]
+  },
+  {
+    "name": "Starter Agent",
+    "price": 0,
+    "price_text": "Free",
+    "period": "forever",
+    "tag": "New Agents",
+    "description": "Get started and prove the platform works for your business.",
+    "features": [
+      "List up to 5 properties",
+      "Basic listing page",
+      "PDF brochure generation",
+      "Direct WhatsApp leads",
+      "Agent profile page"
+    ]
+  },
+  {
+    "name": "Pro Agent",
+    "price": 1499,
+    "price_text": "₹1,499 / month",
+    "period": "month",
+    "tag": "Active Agents",
+    "description": "For agents serious about growing their client base in Tricity.",
+    "features": [
+      "List up to 50 property listings",
+      "Featured in search results",
+      "Professional agent profile",
+      "PDF brochure for every listing",
+      "Lead analytics dashboard",
+      "View count per listing",
+      "Priority listing placement",
+      "Dedicated support"
+    ]
+  },
+  {
+    "name": "Power Agent",
+    "price": 3499,
+    "price_text": "₹3,499 / month",
+    "period": "month",
+    "tag": "Top Performers",
+    "description": "Maximum visibility and automated marketing engine for top performers.",
+    "features": [
+      "Unlimited property listings",
+      "Top of search results & high visibility",
+      "Social media auto-posting (Meta & LinkedIn)",
+      "AI-generated listing descriptions",
+      "Hot lead scoring & immediate alerts",
+      "Verified Agent trust badge",
+      "Monthly performance report",
+      "1-on-1 growth consultation"
+    ]
+  },
+  {
+    "name": "Free Landlord",
+    "price": 0,
+    "price_text": "Free",
+    "period": "forever",
+    "tag": "Individual Owners",
+    "description": "List your property and find genuine tenants or buyers directly.",
+    "features": [
+      "List up to 3 properties",
+      "Direct tenant/buyer contact",
+      "PDF brochure download",
+      "Basic listing page"
+    ]
+  },
+  {
+    "name": "Pro Landlord",
+    "price": 599,
+    "price_text": "₹599 / month",
+    "period": "month",
+    "tag": "Multiple Property Owners",
+    "description": "For landlords with multiple properties who want fast, genuine leads.",
+    "features": [
+      "Unlimited property listings",
+      "Featured in search results",
+      "PDF brochure generation",
+      "Verified Landlord badge",
+      "Lead analytics & view counts",
+      "Rent agreement builder access",
+      "WhatsApp lead alerts",
+      "Priority support"
+    ]
+  }
+]
