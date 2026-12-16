@@ -5,15 +5,22 @@ services:
     environment:
       LLM_PROVIDER: ollama
       OLLAMA_URL: http://ollama:11434 # overrides the localhost value in .env
+      CHAT_MODEL: qwen3:8b
+      EMBED_MODEL: bge-m3
     ports: ["127.0.0.1:8000:8000"]
     extra_hosts: ["host.docker.internal:host-gateway"]
-    depends_on: [ollama]
+    depends_on:
+      ollama:
+        condition: service_started
     restart: unless-stopped
   ollama:
-    image: ollama/ollama
+    build: ./ollama
     environment:
       OLLAMA_KEEP_ALIVE: 24h # keep the model loaded between chats
+      CHAT_MODEL: qwen3:8b
+      EMBED_MODEL: bge-m3
     volumes: ["ollama:/root/.ollama"]
     restart: unless-stopped
+    # Not published to the host; only reachable from the app container via http://ollama:11434
 volumes:
   ollama:

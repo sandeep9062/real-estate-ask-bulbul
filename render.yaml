@@ -1,0 +1,50 @@
+# Render Blueprint for Ask Bulbul.
+# Apply in the Render Dashboard: Blueprints -> Connect this repo -> Apply.
+# Secrets (MONGODB_URI, BULBUL_API_KEY) use sync: false so they are set once
+# in the dashboard and never overwritten by this file.
+
+services:
+  # Private Ollama service: reachable within Render's private network as
+  # http://ollama:11434 from the ask-bulbul web service. Not internet-facing.
+  - type: pserv
+    runtime: docker
+    name: ollama
+    dockerfilePath: ./ollama/Dockerfile
+    dockerContext: ./ollama
+    disk:
+      name: ollama-data
+      mountPath: /root/.ollama
+      sizeGB: 20
+    envVars:
+      - key: OLLAMA_KEEP_ALIVE
+        value: 24h
+      - key: CHAT_MODEL
+        value: qwen3:8b
+      - key: EMBED_MODEL
+        value: bge-m3
+    # Only rebuild when the Ollama service definition changes.
+    buildFilter:
+      paths: ["ollama/**"]
+
+  # Public web service (your existing ask-bulbul deployment).
+  - type: web
+    runtime: docker
+    name: ask-bulbul
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: OLLAMA_URL
+        value: http://ollama:11434
+      - key: LLM_PROVIDER
+        value: ollama
+      - key: DEV_MODE
+        value: false
+      - key: CHAT_MODEL
+        value: qwen3:8b
+      - key: EMBED_MODEL
+        value: bge-m3
+      - key: MONGODB_URI
+        sync: false
+      - key: BULBUL_API_KEY
+        sync: false
